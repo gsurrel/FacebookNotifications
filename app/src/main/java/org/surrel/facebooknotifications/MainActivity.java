@@ -12,6 +12,7 @@ import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 import android.os.Environment;
+import android.preference.PreferenceManager;
 import android.provider.MediaStore;
 import android.provider.Settings;
 import android.util.Log;
@@ -34,7 +35,6 @@ import androidx.core.content.IntentCompat;
 import androidx.core.content.PackageManagerCompat;
 import androidx.core.content.UnusedAppRestrictionsConstants;
 import androidx.core.view.MenuItemCompat;
-import androidx.preference.PreferenceManager;
 
 import com.google.common.util.concurrent.ListenableFuture;
 
