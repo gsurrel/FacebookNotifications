@@ -1,0 +1,1 @@
+Correction du plantage qui empêchait l'application de démarrer après son installation. Elle s'ouvre à nouveau normalement.

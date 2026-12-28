@@ -1,0 +1,1 @@
+S-a remediat eroarea care împiedica deschiderea aplicației după instalare. Acum se deschide din nou normal.

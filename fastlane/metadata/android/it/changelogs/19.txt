@@ -1,0 +1,1 @@
+Corretto l'arresto anomalo che impediva l'avvio dell'app dopo l'installazione. Ora si apre di nuovo normalmente.

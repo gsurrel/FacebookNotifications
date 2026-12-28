@@ -1,0 +1,1 @@
+Corrigido o travamento que impedia a abertura do aplicativo após a instalação. O aplicativo volta a abrir normalmente.
