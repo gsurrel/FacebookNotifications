@@ -7,7 +7,7 @@ Small Android app for getting notified (friends, messages and notifications) whi
 <a href="https://play.google.com/store/apps/details?id=org.surrel.facebooknotifications.gplay" target="_blank">
 <img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png" alt="Get it on Google Play" height="100"/></a>
 
-[Download the latest APK from GitHub Releases](https://github.com/gsurrel/FacebookNotifications/releases/latest).
+[Use the F-Droid website](https://f-droid.org/packages/org.surrel.facebooknotifications/) to have a direct download of the `.apk` file.
 
 ![Notifications for Facebook logo image](https://raw.githubusercontent.com/gsurrel/FacebookNotifications/master/app/src/main/ic_launcher-web.png)
 
