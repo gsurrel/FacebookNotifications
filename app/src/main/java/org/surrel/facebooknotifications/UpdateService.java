@@ -17,6 +17,7 @@ import android.graphics.PixelFormat;
 import android.net.Uri;
 import android.os.Build;
 import android.os.IBinder;
+import android.preference.PreferenceManager;
 import android.provider.Settings;
 import android.util.Log;
 import android.view.Gravity;
@@ -131,7 +132,7 @@ public class UpdateService extends Service {
 
         Log.i("fbn", "Started notification check");
 
-        sharedPreferences = androidx.preference.PreferenceManager.getDefaultSharedPreferences(this);
+        sharedPreferences = PreferenceManager.getDefaultSharedPreferences(this);
 
         webview = new WebView(this);
         webview.setVisibility(View.GONE);

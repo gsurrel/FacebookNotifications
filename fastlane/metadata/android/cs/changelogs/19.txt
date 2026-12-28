@@ -1,0 +1,1 @@
+Opravena chyba, která po instalaci bránila spuštění aplikace. Aplikace se nyní otevře normálně.

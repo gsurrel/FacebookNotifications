@@ -1,0 +1,1 @@
+Rettet krasjen som hindret appen i å starte etter installasjon. Appen åpnes nå som normalt igjen.

@@ -1,0 +1,1 @@
+Kurulumdan sonra uygulamanın açılmasını engelleyen çökme düzeltildi. Uygulama artık normal şekilde açılıyor.

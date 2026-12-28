@@ -1,0 +1,1 @@
+Naprawiono błąd uniemożliwiający uruchomienie aplikacji po jej zainstalowaniu. Aplikacja otwiera się teraz normalnie.

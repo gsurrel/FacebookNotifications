@@ -1,0 +1,1 @@
+Memperbaiki error yang membuat aplikasi tidak bisa dibuka setelah dipasang. Aplikasi kini bisa dibuka seperti biasa.
